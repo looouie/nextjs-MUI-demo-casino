@@ -1,0 +1,82 @@
+{
+  "games": [
+    {
+      "id": "bigbadwolfmegaways",
+      "name": "Big Bad Wolf Megaway",
+      "description": "Big Bad Wolf Megaways will blow your mind with its top-notch graphics and up to 117,649 paylines. A modern take on a Quickspin classic.",
+      "icon": "images/game-icon/big_bad_wolf_megaway.png",
+      "src": "https://d1oij17g4yikkz.cloudfront.net/casino/quickspin/bigbadwolfmegaways/index.html?gameid=bigbadwolfmegaways&moneymode=fun&partnerid=quickspin",
+      "categoryIds": [0, 1, 3]
+    },
+    {
+      "id": "cashtruck",
+      "name": "Cash Truck",
+      "description": "A high-octane post-apocalyptic slot where you attempt a daring highway heist on a truck full of cash.",
+      "icon": "images/game-icon/cashtruck_logo.png",
+      "src": "https://d1oij17g4yikkz.cloudfront.net/casino/quickspin/cashtruck/index.html?gameid=cashtruck&moneymode=fun&partnerid=quickspin",
+      "categoryIds": [0, 1, 3]
+    },
+    {
+      "id": "sakurafortune",
+      "name": "Sakura Fortune",
+      "description": "A beautiful Japanese-themed slot following a princess battling evil emperors for fortune and glory.",
+      "icon": "images/game-icon/sakura_fortune.png",
+      "src": "https://d1oij17g4yikkz.cloudfront.net/casino/quickspin/sakurafortune/index.html?gameid=sakurafortune&moneymode=fun&partnerid=quickspin",
+      "categoryIds": [0, 1, 3]
+    },
+    {
+      "id": "diamondduke",
+      "name": "Diamond Duke",
+      "description": "A nostalgic 1950s-inspired slot with diner vibes, jukebox music, and classic symbols.",
+      "icon": "images/game-icon/diamond-duke.png",
+      "src": "https://d1oij17g4yikkz.cloudfront.net/casino/quickspin/diamondduke/index.html?gameid=diamondduke&moneymode=fun&partnerid=quickspin",
+      "categoryIds": [0, 1, 3]
+    },
+    {
+      "id": "feastingfox",
+      "name": "Feasting Fox",
+      "description": "A sly fox stalks unsuspecting hens in this charming slot full of fun animations and sneaky features.",
+      "icon": "images/game-icon/feasting_fox.png",
+      "src": "https://d1oij17g4yikkz.cloudfront.net/casino/quickspin/feastingfox/index.html?gameid=feastingfox&moneymode=fun&partnerid=quickspin",
+      "categoryIds": [0, 3]
+    },
+    {
+      "id": "bookofinferno94",
+      "name": "Book Of Inferno",
+      "description": "Join Anna the Explorer as she battles demons through the fiery depths of hell in this dark adventure slot.",
+      "icon": "images/game-icon/book_of_inferno_logo.png",
+      "src": "https://d1oij17g4yikkz.cloudfront.net/casino/quickspin/bookofinferno94/index.html?gameid=bookofinferno94&moneymode=fun&partnerid=quickspin",
+      "categoryIds": [0, 2]
+    },
+    {
+      "id": "warpwreckers",
+      "name": "Warp Wreckers",
+      "description": "Travel to a distant planet and power up energy orbs to unlock The Destroyer in this colourful sci-fi slot.",
+      "icon": "images/game-icon/warp_wreckers_powerglyph_logo.png",
+      "src": "https://d1oij17g4yikkz.cloudfront.net/casino/quickspin/warpwreckers/index.html?gameid=warpwreckers&moneymode=fun&partnerid=quickspin",
+      "categoryIds": [0, 2, 3]
+    },
+    {
+      "id": "renosevens",
+      "name": "Reno 7's",
+      "description": "Hit the desert highway and chase lucky sevens all the way to Reno in this retro-style fruit slot.",
+      "icon": "images/game-icon/renoseverns_logo_one_line_shadow.png",
+      "src": "https://d1oij17g4yikkz.cloudfront.net/casino/quickspin/renosevens/index.html?gameid=renosevens&moneymode=fun&partnerid=quickspin",
+      "categoryIds": [0, 3]
+    },
+    {
+      "id": "scattermonsters",
+      "name": "Scatter Monsters",
+      "description": "Party with zombies and demons at a massive underworld music festival in this quirky slot adventure.",
+      "icon": "images/game-icon/scatter-monster-logo.png",
+      "src": "https://d1oij17g4yikkz.cloudfront.net/casino/quickspin/scattermonsters/index.html?gameid=scattermonsters&moneymode=fun&partnerid=quickspin",
+      "categoryIds": [0, 2]
+    }
+  ],
+  "categories": [
+    { "id": 0, "name": "ALL" },
+    { "id": 1, "name": "POPULAR" },
+    { "id": 2, "name": "BONUS BUY" },
+    { "id": 3, "name": "GAMES OF THE MONTH" }
+  ]
+}

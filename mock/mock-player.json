@@ -1,0 +1,48 @@
+[
+  {
+    "id": 1,
+    "username": "alice",
+    "name": "Alice Awesome",
+    "avatar": "images/avatar/02.png",
+    "event": "Last play on Starburst.",
+    "password": "secret"
+  },
+  {
+    "id": 2,
+    "username": "edward",
+    "name": "Edward Beard",
+    "avatar": "images/avatar/01.png",
+    "event": "You won 500 SEK last time!",
+    "password": "secret"
+  },
+  {
+    "id": 3,
+    "username": "bianca",
+    "name": "Bianca Ericsson",
+    "avatar": "images/avatar/02.png",
+    "event": "You have an unused bonus",
+    "password": "secret"
+  },
+  {
+    "id": 4,
+    "username": "lucho",
+    "name": "Lucho GL",
+    "avatar": "images/avatar/01.png",
+    "event": "",
+    "password": "secret"
+  },
+  {
+    "id": 5,
+    "username": "viper",
+    "avatar": "images/avatar/01.png",
+    "event": "",
+    "password": "secret"
+  },
+  {
+    "id": 6,
+    "username": "hera",
+    "avatar": "images/avatar/01.png",
+    "event": "",
+    "password": "secret"
+  }
+]
