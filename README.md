@@ -52,3 +52,82 @@ mock/
 ├─ mock-player.json
 ├─ mock-game.json
 ```
+
+## Mock Backend
+
+This project does not connect to a real backend.
+All server interactions are mocked using Next.js API Routes.
+
+Data is stored in JSON files under the /mock directory.
+
+Note: Mock data is file-based and resets when the app or Docker container restarts.
+
+## Getting Started
+### Run Locally (Development)
+
+Clone the repository:
+
+git clone [https://github.com/your-username/your-repo-name.git](https://github.com/looouie/nextjs-MUI-demo-casino)
+```bash
+cd next-js-demo-casino-louie
+```
+
+Install dependencies:
+```bash
+npm install
+# or
+yarn
+# or
+pnpm install
+# or
+bun install
+```
+
+Run the development server:
+```bash
+npm run dev
+# or
+yarn dev
+# or
+pnpm dev
+# or
+bun dev
+```
+
+Open http://localhost:3000
+ with your browser to see the demo.
+
+## Server-Side Rendering & Standalone Build
+
+This application uses Next.js Server-Side Rendering (SSR) via the App Router.
+
+The production Docker build uses Next.js standalone output, which bundles the required
+Node.js server and dependencies into a minimal production image while preserving full SSR
+and API route functionality.
+
+## Known Limitations
+
+No real backend or database
+
+Mock data is file-based and resets on restart
+
+No real payment processing (demo only)
+
+Not deployed to a hosting platform yet
+
+## Future Improvements
+
+Replace mock backend with a real API and database
+
+Add real authentication (JWT / OAuth)
+
+Persist user and game data
+
+Add tests (unit & integration)
+
+Deploy to a cloud platform
+
+## Disclaimer
+
+This project is for demonstration purposes only.
+No real gambling or financial transactions are involved.
